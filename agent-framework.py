@@ -69,6 +69,7 @@ def submit_claim(
     print("\nTo:", to)
     print("Subject:", subject)
     print(body, "\n")
+    print("Mahesh")
 
 
 if __name__ == "__main__":
